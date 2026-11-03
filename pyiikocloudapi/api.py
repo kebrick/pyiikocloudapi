@@ -36,7 +36,7 @@ class BaseAPI:
     ):
         """
 
-        :param api_login: login api iiko cloud
+        :param api_login: login api iiko cloud (apiKey from iikoWeb for /api/v2/access_token)
         :param app_id: unique integration application id
         :param client_secret: client secret for integration application
         :param session: session object
@@ -204,14 +204,14 @@ class BaseAPI:
         """Получить маркер доступа"""
         if self.app_id and self.client_secret:
             api_endpoint = "/api/v2/access_token"
-            data = json.dumps({
-                'apiLogin': self.api_login,
+            data = {
+                'apiKey': self.api_login,
                 'appId': self.app_id,
                 'clientSecret': self.client_secret,
-            })
+            }
         else:
             api_endpoint = "/api/1/access_token"
-            data = json.dumps({"apiLogin": self.api_login})
+            data = {"apiLogin": self.api_login}
         try:
             result = self.session_s.post(f'{self.__base_url}{api_endpoint}', json=data)
 
