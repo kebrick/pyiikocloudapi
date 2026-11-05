@@ -1,0 +1,482 @@
+{
+  "id": "cc04bf95-0dbb-4389-9a15-48ae7263c5e3",
+  "name": "Наборы",
+  "items": [
+    {
+      "productId": "b9c9cc23-8fc8-4dc4-81d1-89e6279cc555",
+      "name": "Набор Большой Тэйк",
+      "description": "\"Запеченные роллы: Терияки, Сырный Краб ХL, Пижон, Литл чикен \nРоллы: Филадельфия, ролл с огурцом, Банаба, Каприз\"",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 2879.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/bd65af4b21a0fe42ea09cc32bfacf5c8.JPEG",
+          "weight": 1740.0,
+          "nutritions": {
+            "fats": 10.044,
+            "proteins": 6.81,
+            "carbs": 30.809,
+            "energy": 240.868
+          },
+          "sku": "TakeEat0521",
+          "menuItemSizeId": "12c3b6a1-3913-40ec-888c-0966c18f5b12"
+        }
+      ],
+      "menuItemId": "15362051-2d99-41a8-934c-1c1a029e3e73"
+    },
+    {
+      "productId": "e9a2bf91-84a2-4b58-811c-4ecbb55ca3e7",
+      "name": "Запеченный набор Тэйк №5",
+      "description": "Калифория плюс, Техас, Джонни, Сырный краб, Терияки",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 1699.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/0f25dbd319818fa4bf20f713672996ea.JPEG",
+          "weight": 1240.0,
+          "nutritions": {
+            "fats": 10.319,
+            "proteins": 6.383,
+            "carbs": 29.535,
+            "energy": 236.542
+          },
+          "sku": "TakeEat00741",
+          "menuItemSizeId": "1467bf96-371c-424b-8840-cb8a4e70b021"
+        }
+      ],
+      "menuItemId": "17ddae8e-d549-4c6c-9a45-8fae9909d0d8"
+    },
+    {
+      "productId": "5c8d4c7c-c0d8-41e8-88e8-c8d7810001f7",
+      "name": "Набор Тэйк №4",
+      "description": "Роллы: Филадельфия,Калифорния,\nсуши: лосось (2 шт.), острая курица, тори унаги",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 1439.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/4b903fc638fd2add4a60ca82414f7ccc.JPEG",
+          "weight": 565.0,
+          "nutritions": {
+            "fats": 7.59,
+            "proteins": 7.722,
+            "carbs": 31.377,
+            "energy": 224.708
+          },
+          "sku": "TakeEat0374",
+          "menuItemSizeId": "b81f2ef0-e362-4d26-a1df-2f649a48448f"
+        }
+      ],
+      "menuItemId": "36259eb7-d4f4-4d94-84b0-d8668f39c7b0"
+    },
+    {
+      "productId": "8a330861-f2c4-4f64-93a8-93d8ddeb1df3",
+      "name": "Набор Запеченный Тэйк №8",
+      "description": "Калифорния в темпуре, Филадельфия в темпуре, Калифорния плюс, Сырный Краб XL, Мори, Техас, Джонни, Краб Креветка",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 3239.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/1c33c5ae77c23386e1b3c843ed32e659.JPEG",
+          "weight": 2050.0,
+          "nutritions": {
+            "fats": 11.365,
+            "proteins": 6.591,
+            "carbs": 30.436,
+            "energy": 250.397
+          },
+          "sku": "02258",
+          "menuItemSizeId": "e7780e7d-423a-4056-8526-feaac59abc66"
+        }
+      ],
+      "menuItemId": "3828be83-5349-48f3-ab6e-e78d287deafc"
+    },
+    {
+      "productId": "7e77e771-5f7d-49d2-92d0-7f0c6d3184c2",
+      "name": "Запеченный набор Тэйк №4",
+      "description": "Пай Спайси, Сырный Лосось, Краб-креветка, Калифорния Плюс",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 1439.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/a1c14890b37472cdf2e4293b70ebe803.JPEG",
+          "weight": 990.0,
+          "nutritions": {
+            "fats": 12.037,
+            "proteins": 2.75,
+            "carbs": 11.367,
+            "energy": 164.803
+          },
+          "sku": "980134",
+          "menuItemSizeId": "89e43b8f-deaa-4726-8e5e-17dc0831c53c"
+        }
+      ],
+      "menuItemId": "388add6e-32fc-4c83-b318-f7cecf02cd8a"
+    },
+    {
+      "productId": "d0f3e31b-6577-48af-b996-89c1f22f1684",
+      "name": "Запеченный набор Тэйк №3",
+      "description": "Запеченные роллы: Сливочно-сырный, Сэлмон, Краби, Джимми",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 1319.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/7f1ba6fc2f9fb0aadac563a3f103393e.JPEG",
+          "weight": 810.0,
+          "nutritions": {
+            "fats": 12.828,
+            "proteins": 5.919,
+            "carbs": 30.604,
+            "energy": 261.545
+          },
+          "sku": "TakeEat0370",
+          "menuItemSizeId": "4b410588-5ed2-4397-b41d-eb1f17b27e18"
+        }
+      ],
+      "menuItemId": "4ffc8895-8131-43fd-a79e-eb1db4e260b2"
+    },
+    {
+      "productId": "a2a5a38f-f56c-4e92-93bb-c8b45d0f3614",
+      "name": "Набор Мини-Тэйк",
+      "description": "ролл с огурцом, ролл с лососем, мини-криспи, ролл краб крим",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 719.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/4f2688877c527e1219f8cfbeaa2e70bd.JPEG",
+          "weight": 455.0,
+          "nutritions": {
+            "fats": 5.102,
+            "proteins": 6.308,
+            "carbs": 42.413,
+            "energy": 240.803
+          },
+          "sku": "TakeEat0409",
+          "menuItemSizeId": "2b0a65a0-e49a-46ca-af89-1277451e21a5"
+        }
+      ],
+      "menuItemId": "703320b9-702a-4c66-934f-d477570a14f4"
+    },
+    {
+      "productId": "c8537eb7-0e95-4eb2-9b84-539f8db37ce0",
+      "name": "Набор Промо",
+      "description": "Касабланка, Сырный Краб, Чиз, Терияки, Пижон",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 2039.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/5738de667cb27b18a96d84a9415003e0.JPEG",
+          "weight": 1250.0,
+          "nutritions": {
+            "fats": 16.033,
+            "proteins": 6.194,
+            "carbs": 29.05,
+            "energy": 285.271
+          },
+          "sku": "02295",
+          "menuItemSizeId": "f1c30a17-0478-4f03-9ea6-c4c89154c45e"
+        }
+      ],
+      "menuItemId": "7186cf0f-a136-4138-9fde-9b600926c235"
+    },
+    {
+      "productId": "722b08d2-7230-4d2a-ad2b-082244c5a344",
+      "name": "Набор Тэйк №5",
+      "description": "Филадельфия, Калифорния, Форест, Джанго, Краб крим",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 2039.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/441257e3133c0fde165b1b758c67f9c7.JPEG",
+          "weight": 1050.0,
+          "nutritions": {
+            "fats": 10.828,
+            "proteins": 7.061,
+            "carbs": 32.33,
+            "energy": 255.014
+          },
+          "sku": "TakeEat0375",
+          "menuItemSizeId": "f7330606-cfeb-4600-a979-49094b44264b"
+        }
+      ],
+      "menuItemId": "775b0e9f-7b49-47fd-b8da-3ef29ed10d1d"
+    },
+    {
+      "productId": "8498154d-d800-46f4-9871-af3e7b349762",
+      "name": "Набор Тэйк Топ №4",
+      "description": "филадельфия, джимми, чиз, литл чикен",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 1679.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/7bfe0ff4182730f8fee90be46c3c9963.JPEG",
+          "weight": 910.0,
+          "nutritions": {
+            "fats": 11.805,
+            "proteins": 7.589,
+            "carbs": 25.818,
+            "energy": 239.874
+          },
+          "sku": "TakeEat01819",
+          "menuItemSizeId": "f279e5d5-d2c7-4e9d-a07a-e04b1828033c"
+        }
+      ],
+      "menuItemId": "7d775d9e-e754-4c94-8ff8-dd2a66f5d388"
+    },
+    {
+      "productId": "262f9653-f3a6-42e7-9ab2-874e5a31c5bc",
+      "name": "Запеченный набор Мини Тэйк",
+      "description": "Сэлмон, Краби, Литл Чикен (2 шт.)",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 923.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/44e4c95c664413971f908f4a403bc427.JPEG",
+          "weight": 600.0,
+          "nutritions": {
+            "fats": 17.501,
+            "proteins": 8.283,
+            "carbs": 31.317,
+            "energy": 315.904
+          },
+          "sku": "05731",
+          "menuItemSizeId": "6ff93931-c9bd-46bc-8aab-9ccfd461512c"
+        }
+      ],
+      "menuItemId": "893404bd-a6de-427e-8a8a-cd8f6e20b7c0"
+    },
+    {
+      "productId": "5ec69f15-aa45-4252-90bc-357acabfe532",
+      "name": "Запеченный набор Тэйк №2",
+      "description": "Тепло, Сэлмон, Джонни",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 999.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/5e12bf207ab5e23bd51a083d96494750.JPEG",
+          "weight": 680.0,
+          "nutritions": {
+            "fats": 9.226,
+            "proteins": 6.319,
+            "carbs": 30.037,
+            "energy": 228.456
+          },
+          "sku": "TakeEat0369",
+          "menuItemSizeId": "e4c2325a-8407-4daa-83ca-220994d66c4d"
+        }
+      ],
+      "menuItemId": "8bf30694-b48e-4d8d-9147-127d1afd3e97"
+    },
+    {
+      "productId": "8be2ff6f-c3fd-48c2-a401-be05391534f5",
+      "name": "Набор Тэйк №2",
+      "description": "Роллы: Филадельфия, Калифорния в кунжуте, ролл с огурцом, ролл краб крим",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 1319.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/d429d464fb3f986e8b11d39e87eab248.JPEG",
+          "weight": 700.0,
+          "nutritions": {
+            "fats": 7.163,
+            "proteins": 6.375,
+            "carbs": 35.037,
+            "energy": 230.115
+          },
+          "sku": "TakeEat0372",
+          "menuItemSizeId": "2735587f-712d-4df1-a54c-569769e0ab46"
+        }
+      ],
+      "menuItemId": "95f67d43-138e-44e1-86ad-29b87cad4074"
+    },
+    {
+      "productId": "d12ef540-832f-480f-b5d3-b5f0ce12ba33",
+      "name": "Набор Тэйк №3",
+      "description": "Филадельфия, Океан, Снэк, ролл с огурцом, Краб крим, Каприз",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 2159.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/1bf013445019e10e2ad2d6d22b7a8120.JPEG",
+          "weight": 1100.0,
+          "nutritions": {
+            "fats": 10.583,
+            "proteins": 7.08,
+            "carbs": 30.421,
+            "energy": 245.251
+          },
+          "sku": "TakeEat0373",
+          "menuItemSizeId": "525c5568-7966-4fdd-86e5-dd38d8d8153d"
+        }
+      ],
+      "menuItemId": "98e73a53-b745-4be2-893d-6824ecaae1f2"
+    },
+    {
+      "productId": "d6cd2864-5c15-42b4-9860-1f6d9f206db3",
+      "name": "Набор Запеченный Тэйк №6 ",
+      "description": "Сливочно - сырный, Джонни, Мори, Микс ролл, Индиго, Созвездие",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 2759.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/e187fa3e05f91a60fc516b277c64d29a.JPEG",
+          "weight": 1510.0,
+          "nutritions": {
+            "fats": 10.469,
+            "proteins": 5.693,
+            "carbs": 29.227,
+            "energy": 233.904
+          },
+          "sku": "TakeEat01817",
+          "menuItemSizeId": "cecd2b81-fce6-474b-929f-ccb40fdcfad5"
+        }
+      ],
+      "menuItemId": "b259639d-4961-4438-b518-1e4bdec0aec8"
+    },
+    {
+      "productId": "912d2a61-376c-483b-b951-87e9e27ef707",
+      "name": "Набор 3 пиццы",
+      "description": "Пеперони (30 см), Жюльен (30 см), Футбольная (30 см)",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 1919.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/4b29460c876da210335935bf149ad726.JPEG",
+          "weight": 1590.0,
+          "nutritions": {
+            "fats": 9.306,
+            "proteins": 12.342,
+            "carbs": 41.001,
+            "energy": 297.122
+          },
+          "sku": "TakeEat00656",
+          "menuItemSizeId": "6fa3e0ec-585e-4c2f-828b-2ee076fb28fa"
+        }
+      ],
+      "modifierGroups": [
+        {
+          "name": "Выберите пиццы",
+          "id": "3acb97cd-23ce-4c5d-a38b-20e13bf82abf",
+          "restrictions": {
+            "minQuantity": 3.0,
+            "maxQuantity": 3.0
+          },
+          "items": [
+            {
+              "id": "02437f86-9c42-40f3-8ca7-440fecf6ab9f"
+            },
+            {
+              "id": "9d3a3d7a-2b4a-4818-a6bb-3c6e83808a97"
+            },
+            {
+              "id": "927dacf4-a4dc-40a1-9eb7-a90823f9857d"
+            },
+            {
+              "id": "c66e8c06-b8be-4cf3-9d75-21ff2bed2a92"
+            },
+            {
+              "id": "33045519-fe67-40a8-a622-57a0162f3b4e"
+            },
+            {
+              "id": "e5e30d7e-e791-4123-8d5e-09aabd6f6912"
+            },
+            {
+              "id": "5ae41a85-664e-43c1-a28a-bfc189173322"
+            }
+          ],
+          "sku": "0257"
+        }
+      ],
+      "menuItemId": "e931a93e-0919-48bd-ba1d-058f9ad54125"
+    },
+    {
+      "productId": "ac899771-6cd0-44b4-bca3-9b5f517d182c",
+      "name": "### Набор \"4 Пиццы\"",
+      "description": "Пеперони (30 см), Шаверма (30 см), Маргарита (30 см), Ветчина и Грибы (30 см)",
+      "sizePrices": [
+        {
+          "sizeName": "",
+          "sizeCode": "",
+          "isDefault": true,
+          "price": 2519.0,
+          "buttonImageUrl": "https://16a9564f-f8ec-42ba-a998-3027aa809e50.selstorage.ru/take-eat-tso/11087/images/items/4b29460c876da210335935bf149ad726.JPEG",
+          "weight": 2100.0,
+          "nutritions": {
+            "fats": 8.948,
+            "proteins": 10.056,
+            "carbs": 25.288,
+            "energy": 221.911
+          },
+          "sku": "TakeEat02045",
+          "menuItemSizeId": "1c15d696-d158-490d-82e8-cdff59e616cf"
+        }
+      ],
+      "modifierGroups": [
+        {
+          "name": "Выберите пиццы",
+          "id": "3acb97cd-23ce-4c5d-a38b-20e13bf82abf",
+          "restrictions": {
+            "minQuantity": 4.0,
+            "maxQuantity": 4.0
+          },
+          "items": [
+            {
+              "id": "02437f86-9c42-40f3-8ca7-440fecf6ab9f"
+            },
+            {
+              "id": "9d3a3d7a-2b4a-4818-a6bb-3c6e83808a97"
+            },
+            {
+              "id": "927dacf4-a4dc-40a1-9eb7-a90823f9857d"
+            },
+            {
+              "id": "c66e8c06-b8be-4cf3-9d75-21ff2bed2a92"
+            },
+            {
+              "id": "33045519-fe67-40a8-a622-57a0162f3b4e"
+            },
+            {
+              "id": "e5e30d7e-e791-4123-8d5e-09aabd6f6912"
+            },
+            {
+              "id": "5ae41a85-664e-43c1-a28a-bfc189173322"
+            }
+          ],
+          "sku": "0257"
+        }
+      ],
+      "menuItemId": "ed9e59f2-df9a-45b6-9c54-1e8a4dd92167"
+    }
+  ]
+}

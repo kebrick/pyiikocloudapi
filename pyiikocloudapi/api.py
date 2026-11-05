@@ -179,9 +179,14 @@ class BaseAPI:
     def return_dict(self):
         return self.__return_dict
 
-    @headers.setter
-    def headers(self, value: str):
-        self.__return_dict = value
+    @return_dict.setter
+    def return_dict(self, value: bool):
+        self.__return_dict = bool(value)
+
+    @property
+    def last_data(self):
+        """Сырой JSON последнего успешного/_post_request ответа."""
+        return getattr(self, "_IikoTransport__last_data", None)
 
     @property
     def timeout(self):
@@ -636,6 +641,68 @@ class Menu(BaseAPI):
             raise TypeError(self.__class__.__qualname__,
                             self.menu_by_id.__name__,
                             f"Не удалось получить внешнее меню по ID.: \n{err}")
+
+    def menu_by_id_v3(
+        self,
+        external_menu_id: str,
+        organization_id: str = None,
+        organization_ids: List[str] = None,
+        price_category_id: str = None,
+        language: str = None,
+        start_revision: int = None,
+        timeout=BaseAPI.DEFAULT_TIMEOUT,
+    ) -> Union[CustomErrorModel, "BaseMenuByIdV3Model"]:
+        """
+        POST /api/menu/v3/by_id — products + itemsGroups + modifiers.
+
+        Удобный обход позиций: result.iter_enriched_items(), result.counts().
+        В BaseNomenclatureModel: external_menu_to_nomenclature(result).
+        Для schema itemCategories используйте menu_by_id (/api/2/menu/by_id).
+        """
+        from .models import BaseMenuByIdV3Model
+
+        orgs = list(organization_ids or [])
+        if organization_id and organization_id not in orgs:
+            orgs.insert(0, organization_id)
+        if not orgs:
+            raise ParamSetException(
+                self.__class__.__qualname__,
+                self.menu_by_id_v3.__name__,
+                "Нужен organization_id или organization_ids",
+            )
+
+        data = {
+            "externalMenuId": str(external_menu_id),
+            # v3 в доках часто organizationId; Transport/v2 — organizationIds.
+            "organizationId": orgs[0],
+            "organizationIds": orgs,
+        }
+        if price_category_id is not None:
+            data["priceCategoryId"] = price_category_id
+        if language is not None:
+            data["language"] = language
+        if start_revision is not None:
+            data["startRevision"] = start_revision
+
+        try:
+            return self._post_request(
+                url="/api/menu/v3/by_id",
+                data=data,
+                model_response_data=BaseMenuByIdV3Model,
+                timeout=timeout,
+            )
+        except requests.exceptions.RequestException as err:
+            raise TokenException(
+                self.__class__.__qualname__,
+                self.menu_by_id_v3.__name__,
+                f"Не удалось получить внешнее меню v3 по ID.: \n{err}",
+            )
+        except TypeError as err:
+            raise TypeError(
+                self.__class__.__qualname__,
+                self.menu_by_id_v3.__name__,
+                f"Не удалось получить внешнее меню v3 по ID.: \n{err}",
+            )
 
     def stop_lists(self, organization_ids: List[str], return_size: bool = False,
                    terminal_groups_ids: List[str] = None,

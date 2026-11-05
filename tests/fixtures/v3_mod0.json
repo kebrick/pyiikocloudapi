@@ -1,0 +1,25 @@
+{
+  "sku": "980519",
+  "id": "02437f86-9c42-40f3-8ca7-440fecf6ab9f",
+  "description": "Пицца-соус, соус сливочно-чесночный, шампиньоны, сыр Моцарелла, сыр Пармезан\n(30 см)",
+  "name": "Пицца Грибная",
+  "restrictions": {},
+  "isHidden": false,
+  "buttonImageUrl": "",
+  "weight": 550.0,
+  "measureUnitType": "GRAM",
+  "tags": [],
+  "sizePrices": [
+    {
+      "price": 0.0
+    }
+  ],
+  "nutritions": {
+    "fats": 11.275,
+    "proteins": 11.16,
+    "carbs": 39.268,
+    "energy": 303.183
+  },
+  "productCategoryId": "23e307ad-4fc6-66c5-0167-c0b328e83140",
+  "paymentSubjectCode": "1"
+}

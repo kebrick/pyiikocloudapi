@@ -1,6 +1,6 @@
 from decimal import Decimal
 from enum import Enum
-from typing import Optional, List, Union, Any
+from typing import Optional, List, Union, Any, Dict, Iterable
 
 from pydantic import BaseModel, Field, field_validator
 
@@ -830,85 +830,357 @@ class ICIAllergenGroupModel(IdNameModel):
 
 
 class MBIdICTaxCategoryModel(IdNameModel):
-    percentage: float
+    percentage: Optional[float] = None
 
 
 class MBIdICISPriceModel(BaseModel):
-    organization_id: str = Field(alias='organizationId')
-    price: float
+    """Цена во внешнем меню: v2 (organizationId) или v3 (organizations[])."""
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    organization_id: Optional[str] = Field(None, alias="organizationId")
+    organizations: Optional[List[str]] = None
+    price: Optional[Union[float, str, int]] = None
+    tax_category_id: Optional[str] = Field(None, alias="taxCategoryId")
 
 
 class MBIdICISIMGRestrictionModel(BaseModel):
-    min_quantity: int
-    max_quantity: int
-    free_quantity: int
-    by_default: int
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    min_quantity: Optional[int] = Field(0, alias="minQuantity")
+    max_quantity: Optional[int] = Field(0, alias="maxQuantity")
+    free_quantity: Optional[int] = Field(0, alias="freeQuantity")
+    by_default: Optional[Union[int, str]] = Field(0, alias="byDefault")
+    hide_if_default_quantity: Optional[bool] = Field(None, alias="hideIfDefaultQuantity")
 
 
 class MBIdICISIMGItemModel(BaseModel):
-    prices: List[MBIdICISPriceModel]
-    sku: str
-    name: str
-    description: str
-    button_image: str = Field(alias='buttonImage')
-    restrictions: MBIdICISIMGRestrictionModel
-    allergen_groups: Optional[List[ICIAllergenGroupModel]] = Field(None, alias='allergenGroups')
-    nutrition_per_hundred_grams: dict = Field(alias='nutritionPerHundredGrams')
-    portion_weight_grams: float = Field(alias='portionWeightGrams')
-    tags: List[IdNameModel]
-    item_id: str = Field(alias='itemId')
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    prices: Optional[List[MBIdICISPriceModel]] = None
+    sku: Optional[str] = None
+    name: Optional[str] = None
+    description: Optional[str] = None
+    button_image: Optional[str] = Field(None, alias="buttonImage")
+    button_image_url: Optional[str] = Field(None, alias="buttonImageUrl")
+    restrictions: Optional[Union[MBIdICISIMGRestrictionModel, List[MBIdICISIMGRestrictionModel]]] = None
+    allergen_groups: Optional[List[ICIAllergenGroupModel]] = Field(None, alias="allergenGroups")
+    nutrition_per_hundred_grams: Optional[Any] = Field(None, alias="nutritionPerHundredGrams")
+    nutritions: Optional[Any] = None
+    portion_weight_grams: Optional[Union[float, str, int]] = Field(None, alias="portionWeightGrams")
+    tags: Optional[List[Any]] = None
+    item_id: Optional[str] = Field(None, alias="itemId")
+    is_hidden: Optional[bool] = Field(None, alias="isHidden")
+    product_category_id: Optional[str] = Field(None, alias="productCategoryId")
 
 
 class MBIdICISItemModifierGroupModel(BaseModel):
-    items: List[MBIdICISIMGItemModel]
-    name: str
-    description: str
-    restrictions: MBIdICISIMGRestrictionModel
-    can_be_divided: bool = Field(alias='canBeDivided')
-    item_group_id: str = Field(alias='itemGroupId')
-    child_modifiers_have_min_max_restrictions: bool = Field(alias="childModifiersHaveMinMaxRestrictions")
-    sku: str
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    items: Optional[List[MBIdICISIMGItemModel]] = None
+    name: Optional[str] = None
+    description: Optional[str] = None
+    restrictions: Optional[MBIdICISIMGRestrictionModel] = None
+    can_be_divided: Optional[Union[bool, str]] = Field(None, alias="canBeDivided")
+    item_group_id: Optional[str] = Field(None, alias="itemGroupId")
+    child_modifiers_have_min_max_restrictions: Optional[bool] = Field(
+        None, alias="childModifiersHaveMinMaxRestrictions"
+    )
+    sku: Optional[str] = None
+    is_hidden: Optional[bool] = Field(None, alias="isHidden")
 
 
 class MBIdICItemSizeModel(BaseModel):
-    prices: MBIdICISPriceModel
-    item_modifier_groups: List[MBIdICISItemModifierGroupModel] = Field(alias='itemModifierGroups')
-    sku: str
-    size_code: str = Field(alias='sizeCode')
-    size_name: str = Field(aliad='sizeName')
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    prices: Optional[Union[MBIdICISPriceModel, List[MBIdICISPriceModel]]] = None
+    item_modifier_groups: Optional[List[MBIdICISItemModifierGroupModel]] = Field(
+        None, alias="itemModifierGroups"
+    )
+    sku: Optional[str] = None
+    size_code: Optional[str] = Field(None, alias="sizeCode")
+    size_name: Optional[str] = Field(None, alias="sizeName")
     is_default: Optional[bool] = Field(None, alias="isDefault")
-    portion_weight_grams: float = Field(alias='portionWeightGrams')
-    size_id: str = Field(alias='sizeId')
-    nutrition_per_hundred_grams: dict = Field(alias='nutritionPerHundredGrams')
+    portion_weight_grams: Optional[Union[float, str, int]] = Field(None, alias="portionWeightGrams")
+    size_id: Optional[str] = Field(None, alias="sizeId")
+    nutrition_per_hundred_grams: Optional[Any] = Field(None, alias="nutritionPerHundredGrams")
+    nutritions: Optional[Any] = None
     button_image_url: Optional[str] = Field(None, alias="buttonImageUrl")
-    button_image_cropped_url: str = Field(alias="buttonImageCroppedUrl")
+    button_image_cropped_url: Optional[str] = Field(None, alias="buttonImageCroppedUrl")
+    is_hidden: Optional[bool] = Field(None, alias="isHidden")
+    measure_unit_type: Optional[str] = Field(None, alias="measureUnitType")
 
 
 class MBIdICItemModel(BaseModel):
-    sku: str
-    name: str
-    description: str
-    allergen_groups: Optional[List[ICIAllergenGroupModel]] = Field(None, alias='allergenGroups')
-    item_id: str = Field(alias='itemId')
-    modifier_schema_id: Optional[str] = Field(None, alias='modifierSchemaId')
-    tax_category: Optional[MBIdICTaxCategoryModel] = None
-    order_item_type: Optional[str] = None
-    item_sizes: Optional[List[MBIdICItemSizeModel]] = None
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    sku: Optional[str] = None
+    name: Optional[str] = None
+    description: Optional[str] = None
+    allergen_groups: Optional[List[ICIAllergenGroupModel]] = Field(None, alias="allergenGroups")
+    allergens: Optional[List[Any]] = None
+    item_id: Optional[str] = Field(None, alias="itemId")
+    modifier_schema_id: Optional[str] = Field(None, alias="modifierSchemaId")
+    modifier_schema_name: Optional[str] = Field(None, alias="modifierSchemaName")
+    tax_category: Optional[Any] = None
+    order_item_type: Optional[str] = Field(None, alias="orderItemType")
+    item_sizes: Optional[List[MBIdICItemSizeModel]] = Field(None, alias="itemSizes")
+    type: Optional[str] = None
+    measure_unit: Optional[str] = Field(None, alias="measureUnit")
+    product_category_id: Optional[str] = Field(None, alias="productCategoryId")
+    is_hidden: Optional[bool] = Field(None, alias="isHidden")
+    can_set_open_price: Optional[bool] = Field(None, alias="canSetOpenPrice")
+    use_balance_for_sell: Optional[bool] = Field(None, alias="useBalanceForSell")
+    tags: Optional[List[Any]] = None
 
     def __str__(self):
-        return self.name
+        return self.name or self.item_id or ""
 
 
 class MBIdItemCategoryModel(IdNameModel):
-    description: str
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    description: Optional[str] = None
     button_image_url: Optional[str] = Field(None, alias="buttonImageUrl")
     header_image_url: Optional[str] = Field(None, alias="headerImageUrl")
-    items: List[MBIdICItemModel]
+    items: Optional[List[MBIdICItemModel]] = None
+    iiko_group_id: Optional[str] = Field(None, alias="iikoGroupId")
+    is_hidden: Optional[bool] = Field(None, alias="isHidden")
 
 
-class BaseMenuByIdModel(IdNameModel):
-    description: str
+class MenuProductCategoryModel(BaseModel):
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    id: str
+    name: Optional[str] = None
+    is_deleted: Optional[bool] = Field(False, alias="isDeleted")
+
+    @field_validator("id", mode="before")
+    @classmethod
+    def _id_to_str(cls, value: Any) -> str:
+        return str(value)
+
+
+class BaseMenuByIdModel(BaseModel):
+    """Ответ /api/2/menu/by_id (itemCategories)."""
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    id: Optional[Union[str, int]] = None
+    name: Optional[str] = None
+    description: Optional[str] = None
     item_categories: Optional[List[MBIdItemCategoryModel]] = Field(None, alias="itemCategories")
+    product_categories: Optional[List[MenuProductCategoryModel]] = Field(
+        None, alias="productCategories"
+    )
+    revision: Optional[int] = None
+    format_version: Optional[int] = Field(None, alias="formatVersion")
+    button_image_url: Optional[str] = Field(None, alias="buttonImageUrl")
+
+
+# --- /api/menu/v3/by_id ---
+# Schema: products (индекс) + itemsGroups[].items (витрина) + modifiers.
+
+
+class MenuV3SizePriceModel(BaseModel):
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    size_name: Optional[str] = Field(None, alias="sizeName")
+    size_code: Optional[str] = Field(None, alias="sizeCode")
+    size_id: Optional[str] = Field(None, alias="sizeId")
+    menu_item_size_id: Optional[str] = Field(None, alias="menuItemSizeId")
+    is_default: Optional[bool] = Field(None, alias="isDefault")
+    price: Optional[float] = None
+    button_image_url: Optional[str] = Field(None, alias="buttonImageUrl")
+    weight: Optional[Union[float, int]] = None
+    sku: Optional[str] = None
+    nutritions: Optional[Any] = None
+    measure_unit_type: Optional[str] = Field(None, alias="measureUnitType")
+
+
+class MenuV3RestrictionModel(BaseModel):
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    min_quantity: Optional[Union[float, int]] = Field(None, alias="minQuantity")
+    max_quantity: Optional[Union[float, int]] = Field(None, alias="maxQuantity")
+    free_quantity: Optional[Union[float, int]] = Field(None, alias="freeQuantity")
+    by_default: Optional[Union[float, int]] = Field(None, alias="byDefault")
+
+
+class MenuV3ModifierGroupItemRef(BaseModel):
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    id: str
+
+    @field_validator("id", mode="before")
+    @classmethod
+    def _id_to_str(cls, value: Any) -> str:
+        return str(value)
+
+
+class MenuV3ModifierGroupModel(BaseModel):
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    id: Optional[str] = None
+    name: Optional[str] = None
+    sku: Optional[str] = None
+    restrictions: Optional[MenuV3RestrictionModel] = None
+    items: Optional[List[MenuV3ModifierGroupItemRef]] = None
+
+
+class MenuV3GroupItemModel(BaseModel):
+    """Позиция витрины в itemsGroups[].items."""
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    product_id: str = Field(alias="productId")
+    name: Optional[str] = None
+    description: Optional[str] = None
+    menu_item_id: Optional[str] = Field(None, alias="menuItemId")
+    size_prices: Optional[List[MenuV3SizePriceModel]] = Field(None, alias="sizePrices")
+    modifier_groups: Optional[List[MenuV3ModifierGroupModel]] = Field(
+        None, alias="modifierGroups"
+    )
+
+    @field_validator("product_id", mode="before")
+    @classmethod
+    def _pid_to_str(cls, value: Any) -> str:
+        return str(value)
+
+
+class MenuV3ItemsGroupModel(BaseModel):
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    id: str
+    name: Optional[str] = None
+    items: Optional[List[MenuV3GroupItemModel]] = None
+
+    @field_validator("id", mode="before")
+    @classmethod
+    def _id_to_str(cls, value: Any) -> str:
+        return str(value)
+
+
+class MenuV3ProductIndexModel(BaseModel):
+    """Элемент массива products — справочник без name/price."""
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    id: str
+    sku: Optional[str] = None
+    measure_unit: Optional[str] = Field(None, alias="measureUnit")
+    product_category_id: Optional[str] = Field(None, alias="productCategoryId")
+    payment_subject_code: Optional[str] = Field(None, alias="paymentSubjectCode")
+    order_item_type: Optional[str] = Field(None, alias="orderItemType")
+
+    @field_validator("id", mode="before")
+    @classmethod
+    def _id_to_str(cls, value: Any) -> str:
+        return str(value)
+
+
+class MenuV3ModifierModel(BaseModel):
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    id: str
+    name: Optional[str] = None
+    description: Optional[str] = None
+    sku: Optional[str] = None
+    is_hidden: Optional[bool] = Field(None, alias="isHidden")
+    button_image_url: Optional[str] = Field(None, alias="buttonImageUrl")
+    weight: Optional[Union[float, int]] = None
+    measure_unit_type: Optional[str] = Field(None, alias="measureUnitType")
+    tags: Optional[List[Any]] = None
+    size_prices: Optional[List[MenuV3SizePriceModel]] = Field(None, alias="sizePrices")
+    nutritions: Optional[Any] = None
+    product_category_id: Optional[str] = Field(None, alias="productCategoryId")
+    payment_subject_code: Optional[str] = Field(None, alias="paymentSubjectCode")
+    restrictions: Optional[Any] = None
+
+    @field_validator("id", mode="before")
+    @classmethod
+    def _id_to_str(cls, value: Any) -> str:
+        return str(value)
+
+
+class MenuV3EnrichedItem(BaseModel):
+    """Удобное объединение itemsGroups.item + products[id]."""
+    model_config = {"extra": "ignore"}
+
+    product_id: str
+    menu_item_id: Optional[str] = None
+    name: str
+    description: Optional[str] = None
+    group_id: str
+    group_name: Optional[str] = None
+    sku: Optional[str] = None
+    measure_unit: Optional[str] = None
+    product_category_id: Optional[str] = None
+    order_item_type: Optional[str] = None
+    size_prices: List[MenuV3SizePriceModel] = []
+    modifier_groups: List[MenuV3ModifierGroupModel] = []
+    default_price: Optional[float] = None
+    default_image_url: Optional[str] = None
+    weight: Optional[float] = None
+
+
+class BaseMenuByIdV3Model(BaseModel):
+    """Ответ POST /api/menu/v3/by_id."""
+    model_config = {"extra": "ignore", "populate_by_name": True}
+
+    id: Optional[Union[str, int]] = None
+    name: Optional[str] = None
+    products: Optional[List[MenuV3ProductIndexModel]] = None
+    items_groups: Optional[List[MenuV3ItemsGroupModel]] = Field(None, alias="itemsGroups")
+    modifiers: Optional[List[MenuV3ModifierModel]] = None
+    product_categories: Optional[List[MenuProductCategoryModel]] = Field(
+        None, alias="productCategories"
+    )
+    allergen_groups: Optional[List[Any]] = Field(None, alias="allergenGroups")
+    override_tax_categories: Optional[Any] = Field(None, alias="overrideTaxCategories")
+
+    def products_by_id(self) -> Dict[str, MenuV3ProductIndexModel]:
+        return {p.id: p for p in (self.products or []) if p.id}
+
+    def modifiers_by_id(self) -> Dict[str, MenuV3ModifierModel]:
+        return {m.id: m for m in (self.modifiers or []) if m.id}
+
+    def iter_enriched_items(self) -> Iterable[MenuV3EnrichedItem]:
+        """Позиции меню с полями из products[] (sku, measureUnit, category)."""
+        index = self.products_by_id()
+        for group in self.items_groups or []:
+            for item in group.items or []:
+                meta = index.get(item.product_id)
+                sizes = list(item.size_prices or [])
+                default = next((s for s in sizes if s.is_default), None) or (
+                    sizes[0] if sizes else None
+                )
+                yield MenuV3EnrichedItem(
+                    product_id=item.product_id,
+                    menu_item_id=item.menu_item_id,
+                    name=item.name or (meta.sku if meta else None) or item.product_id,
+                    description=item.description,
+                    group_id=group.id,
+                    group_name=group.name,
+                    sku=(default.sku if default and default.sku else None)
+                    or (meta.sku if meta else None),
+                    measure_unit=meta.measure_unit if meta else None,
+                    product_category_id=(
+                        meta.product_category_id if meta else None
+                    ),
+                    order_item_type=meta.order_item_type if meta else None,
+                    size_prices=sizes,
+                    modifier_groups=list(item.modifier_groups or []),
+                    default_price=default.price if default else None,
+                    default_image_url=default.button_image_url if default else None,
+                    weight=float(default.weight) if default and default.weight is not None else None,
+                )
+
+    def counts(self) -> Dict[str, int]:
+        items = sum(len(g.items or []) for g in (self.items_groups or []))
+        return {
+            "products": len(self.products or []),
+            "items_groups": len(self.items_groups or []),
+            "items": items,
+            "modifiers": len(self.modifiers or []),
+            "product_categories": len(self.product_categories or []),
+        }
 
 
 # Cancel Causes

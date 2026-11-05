@@ -127,7 +127,9 @@ iiko Transport(iiko Cloud API) по словам _**разработчиков**
   - [x] [Removal types (reasons for deletion).](https://api-ru.iiko.services/#tag/Dictionaries/paths/~1api~11~1removal_types/post)
   - [x] [Get tips tipes for api-login`s rms group.](https://api-ru.iiko.services/#tag/Dictionaries/paths/~1api~11~1tips_types/post)
 - Menu
-  - [x] [Menu.](https://api-ru.iiko.services/#tag/Menu/paths/~1api~11~1nomenclature/post)
+  - [x] [Menu /api/1/nomenclature](https://api-ru.iiko.services/#tag/Menu/paths/~1api~11~1nomenclature/post) *(deprecated / METHOD_DISCONTINUED — use menu_by_id_v3)*
+  - [x] [External menu v2 /api/2/menu/by_id](https://api-ru.iiko.services) (`itemCategories`)
+  - [x] [External menu v3 /api/menu/v3/by_id](https://api-ru.iiko.services) (`products` + `itemsGroups` + `modifiers`) — `BaseMenuByIdV3Model.iter_enriched_items()`, `external_menu_to_nomenclature` / `menu_v3_to_nomenclature`
   - [x] [External menus with price categories.](https://api-ru.iiko.services/#tag/Menu/paths/~1api~12~1menu/post)
   - [x] [Retrieve external menu by ID.](https://api-ru.iiko.services/#tag/Menu/paths/~1api~12~1menu~1by_id/post)
   - [x] [Out-of-stock items.](https://api-ru.iiko.services/#tag/Menu/paths/~1api~11~1stop_lists/post)

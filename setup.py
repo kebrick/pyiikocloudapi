@@ -2,7 +2,7 @@ from setuptools import setup
 
 with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
-VERSION = '0.0.33'
+VERSION = '0.0.35'
 setup(
     name='pyiikocloudapi',
     version=VERSION,
@@ -16,8 +16,8 @@ setup(
     author_email='tvari.bobro@yandex.ru',
     license='MIT',
     project_urls={
-        'Source': 'https://github.com/kebrick/pyiikocloupapi',
-        'Tracker': 'https://github.com/kebrick/pyiikocloupapi/issues',
+        'Source': 'https://github.com/kebrick/pyiikocloudapi',
+        'Tracker': 'https://github.com/kebrick/pyiikocloudapi/issues',
     },
     install_requires=['requests', 'pydantic'],
 
